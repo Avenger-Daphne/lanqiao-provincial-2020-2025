@@ -1,0 +1,8293 @@
+{
+  "schema_version": 1,
+  "title": "蓝桥杯大学生省赛题集（2020—2025）",
+  "source": {
+    "name": "蓝桥杯官方题库公开列表接口",
+    "homepage": "https://www.lanqiao.cn/",
+    "list_endpoint": "https://www.lanqiao.cn/api/v2/problems/",
+    "filter": "tags=省赛",
+    "retrieved_at": "2026-12-09T15:45:17+08:00"
+  },
+  "selection": {
+    "stage": "省赛",
+    "start_year": 2020,
+    "end_year": 2025,
+    "problem_count": 353
+  },
+  "years": [
+    {
+      "year": 2020,
+      "count": 29,
+      "tracks": {
+        "算法": 29
+      }
+    },
+    {
+      "year": 2021,
+      "count": 28,
+      "tracks": {
+        "算法": 28
+      }
+    },
+    {
+      "year": 2022,
+      "count": 72,
+      "tracks": {
+        "算法": 59,
+        "Web 应用开发": 13
+      }
+    },
+    {
+      "year": 2023,
+      "count": 72,
+      "tracks": {
+        "算法": 60,
+        "Web 应用开发": 12
+      }
+    },
+    {
+      "year": 2024,
+      "count": 73,
+      "tracks": {
+        "Web 应用开发": 28,
+        "算法": 45
+      }
+    },
+    {
+      "year": 2025,
+      "count": 79,
+      "tracks": {
+        "算法": 49,
+        "Web 应用开发": 14,
+        "人工智能应用": 16
+      }
+    }
+  ],
+  "problems": [
+    {
+      "official_id": 348,
+      "title": "回文日期",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.73,
+      "students_count": 15748,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/348/learning/"
+    },
+    {
+      "official_id": 497,
+      "title": "成绩分析",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 222,
+      "pass_rate": 0.94,
+      "students_count": 74975,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/497/learning/"
+    },
+    {
+      "official_id": 498,
+      "title": "回文日期",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1564,
+      "pass_rate": 0.688,
+      "students_count": 88909,
+      "tags": [
+        "模拟",
+        "构造"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "构造",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/498/learning/"
+    },
+    {
+      "official_id": 499,
+      "title": "子串分值",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.604,
+      "students_count": 21726,
+      "tags": [
+        "前缀和",
+        "枚举",
+        "贡献计算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "前缀和",
+        "枚举",
+        "省赛",
+        "贡献计算"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/499/learning/"
+    },
+    {
+      "official_id": 501,
+      "title": "字串排序",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.279,
+      "students_count": 31747,
+      "tags": [
+        "思维",
+        "贡献计算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "思维",
+        "省赛",
+        "贡献计算"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/501/learning/"
+    },
+    {
+      "official_id": 502,
+      "title": "成绩统计",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 283,
+      "pass_rate": 0.907,
+      "students_count": 127685,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/502/learning/"
+    },
+    {
+      "official_id": 503,
+      "title": "平面切分",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.659,
+      "students_count": 22489,
+      "tags": [
+        "规律",
+        "思维",
+        "计算几何"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "规律",
+        "思维",
+        "省赛",
+        "计算几何"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/503/learning/"
+    },
+    {
+      "official_id": 504,
+      "title": "单词分析",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.879,
+      "students_count": 204988,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/504/learning/"
+    },
+    {
+      "official_id": 505,
+      "title": "数字三角形",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.797,
+      "students_count": 91113,
+      "tags": [
+        "动态规划",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "省赛",
+        "动态规划",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/505/learning/"
+    },
+    {
+      "official_id": 506,
+      "title": "作物杂交",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1028,
+      "pass_rate": 0.721,
+      "students_count": 34499,
+      "tags": [
+        "优先队列",
+        "动态规划",
+        "搜索",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "优先队列",
+        "省赛",
+        "动态规划",
+        "搜索",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/506/learning/"
+    },
+    {
+      "official_id": 587,
+      "title": "约数个数",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.976,
+      "students_count": 21225,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/587/learning/"
+    },
+    {
+      "official_id": 592,
+      "title": "门牌制作",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.962,
+      "students_count": 117466,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/592/learning/"
+    },
+    {
+      "official_id": 593,
+      "title": "既约分数",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 283,
+      "pass_rate": 0.953,
+      "students_count": 40920,
+      "tags": [
+        "GCD",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "GCD",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/593/learning/"
+    },
+    {
+      "official_id": 594,
+      "title": "蛇形填数",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 632,
+      "pass_rate": 0.962,
+      "students_count": 65944,
+      "tags": [
+        "模拟",
+        "规律",
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "规律",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/594/learning/"
+    },
+    {
+      "official_id": 595,
+      "title": "七段码",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1681,
+      "pass_rate": 0.849,
+      "students_count": 50785,
+      "tags": [
+        "状压DP",
+        "BFS",
+        "搜索",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "省赛",
+        "状压DP",
+        "BFS",
+        "搜索",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/595/learning/"
+    },
+    {
+      "official_id": 596,
+      "title": "平面分割",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.92,
+      "students_count": 9234,
+      "tags": [
+        "规律",
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "规律",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/596/learning/"
+    },
+    {
+      "official_id": 597,
+      "title": "跑步锻炼",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 617,
+      "pass_rate": 0.94,
+      "students_count": 66409,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/597/learning/"
+    },
+    {
+      "official_id": 598,
+      "title": "排序",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1282,
+      "pass_rate": 0.933,
+      "students_count": 48560,
+      "tags": [
+        "构造"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "构造",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/598/learning/"
+    },
+    {
+      "official_id": 1037,
+      "title": "子串分值和",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.537,
+      "students_count": 20924,
+      "tags": [
+        "前缀和",
+        "枚举",
+        "贡献计算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "前缀和",
+        "枚举",
+        "省赛",
+        "贡献计算"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1037/learning/"
+    },
+    {
+      "official_id": 1065,
+      "title": "寻找2020",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.776,
+      "students_count": 15842,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1065/learning/"
+    },
+    {
+      "official_id": 1554,
+      "title": "斐波那契数列最大公约数",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 864,
+      "pass_rate": 0.939,
+      "students_count": 6089,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1554/learning/"
+    },
+    {
+      "official_id": 2353,
+      "title": "日期格式",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.963,
+      "students_count": 8743,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2353/learning/"
+    },
+    {
+      "official_id": 2355,
+      "title": "排水管道",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1790,
+      "pass_rate": 0.418,
+      "students_count": 3272,
+      "tags": [
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2355/learning/"
+    },
+    {
+      "official_id": 2357,
+      "title": "限高杆",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.482,
+      "students_count": 5810,
+      "tags": [
+        "Dijkstra"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "Dijkstra",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2357/learning/"
+    },
+    {
+      "official_id": 2359,
+      "title": "数青蛙",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1564,
+      "pass_rate": 0.961,
+      "students_count": 6051,
+      "tags": [
+        "枚举",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "枚举",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2359/learning/"
+    },
+    {
+      "official_id": 2360,
+      "title": "互质",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.933,
+      "students_count": 6664,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2360/learning/"
+    },
+    {
+      "official_id": 2361,
+      "title": "车牌",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1116,
+      "pass_rate": 0.925,
+      "students_count": 8220,
+      "tags": [
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "省赛",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2361/learning/"
+    },
+    {
+      "official_id": 2362,
+      "title": "Fibonacci 集合",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 622,
+      "pass_rate": 0.92,
+      "students_count": 4442,
+      "tags": [
+        "优先队列",
+        "递推"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "优先队列",
+        "省赛",
+        "递推"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2362/learning/"
+    },
+    {
+      "official_id": 17033,
+      "title": "荒岛探测",
+      "year": 2020,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.169,
+      "students_count": 1934,
+      "tags": [
+        "思维",
+        "计算几何"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2020",
+        "思维",
+        "省赛",
+        "计算几何"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/17033/learning/"
+    },
+    {
+      "official_id": 1443,
+      "title": "卡片",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 283,
+      "pass_rate": 0.963,
+      "students_count": 84779,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1443/learning/"
+    },
+    {
+      "official_id": 1444,
+      "title": "相乘",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.934,
+      "students_count": 23790,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1444/learning/"
+    },
+    {
+      "official_id": 1445,
+      "title": "空间",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 222,
+      "pass_rate": 0.957,
+      "students_count": 78147,
+      "tags": [
+        "单位换算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "单位换算"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1445/learning/"
+    },
+    {
+      "official_id": 1446,
+      "title": "ASC",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 283,
+      "pass_rate": 0.974,
+      "students_count": 63161,
+      "tags": [
+        "单位换算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "单位换算"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1446/learning/"
+    },
+    {
+      "official_id": 1447,
+      "title": "砝码称重",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 707,
+      "pass_rate": 0.773,
+      "students_count": 42795,
+      "tags": [
+        "动态规划",
+        "背包问题"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "动态规划",
+        "背包问题"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1447/learning/"
+    },
+    {
+      "official_id": 1449,
+      "title": "直线",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 946,
+      "pass_rate": 0.755,
+      "students_count": 42820,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1449/learning/"
+    },
+    {
+      "official_id": 1450,
+      "title": "异或数列",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.729,
+      "students_count": 14688,
+      "tags": [
+        "思维",
+        "博弈",
+        "二进制"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "思维",
+        "省赛",
+        "博弈",
+        "二进制"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1450/learning/"
+    },
+    {
+      "official_id": 1451,
+      "title": "左孩子右兄弟",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.818,
+      "students_count": 19635,
+      "tags": [
+        "树形DP",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "树形DP",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1451/learning/"
+    },
+    {
+      "official_id": 1452,
+      "title": "时间显示",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 184,
+      "pass_rate": 0.942,
+      "students_count": 63262,
+      "tags": [
+        "单位换算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "单位换算"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1452/learning/"
+    },
+    {
+      "official_id": 1456,
+      "title": "括号序列",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.408,
+      "students_count": 29027,
+      "tags": [
+        "思维",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "思维",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1456/learning/"
+    },
+    {
+      "official_id": 1457,
+      "title": "杨辉三角形",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1624,
+      "pass_rate": 0.403,
+      "students_count": 61141,
+      "tags": [
+        "规律",
+        "思维",
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "规律",
+        "思维",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1457/learning/"
+    },
+    {
+      "official_id": 1458,
+      "title": "双向排序",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.18,
+      "students_count": 26714,
+      "tags": [
+        "线段树",
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "线段树",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1458/learning/"
+    },
+    {
+      "official_id": 1459,
+      "title": "分果果",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.472,
+      "students_count": 8598,
+      "tags": [
+        "单调队列",
+        "思维",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "单调队列",
+        "思维",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1459/learning/"
+    },
+    {
+      "official_id": 1460,
+      "title": "路径",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 222,
+      "pass_rate": 0.879,
+      "students_count": 54504,
+      "tags": [
+        "图论",
+        "动态规划",
+        "LCM",
+        "最短路问题"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "图论",
+        "省赛",
+        "动态规划",
+        "LCM",
+        "最短路问题"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1460/learning/"
+    },
+    {
+      "official_id": 1461,
+      "title": "最少砝码",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.894,
+      "students_count": 22956,
+      "tags": [
+        "规律",
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "规律",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1461/learning/"
+    },
+    {
+      "official_id": 1462,
+      "title": "回路计数",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.734,
+      "students_count": 19891,
+      "tags": [
+        "动态规划",
+        "状压DP"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "动态规划",
+        "状压DP"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1462/learning/"
+    },
+    {
+      "official_id": 1463,
+      "title": "货物摆放",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1201,
+      "pass_rate": 0.837,
+      "students_count": 67285,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1463/learning/"
+    },
+    {
+      "official_id": 1578,
+      "title": "年份计数",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.975,
+      "students_count": 2596,
+      "tags": [
+        "代码填空"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "代码填空"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/1578/learning/"
+    },
+    {
+      "official_id": 2363,
+      "title": "城邦",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 556,
+      "pass_rate": 0.856,
+      "students_count": 7287,
+      "tags": [
+        "最小生成树"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "最小生成树",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2363/learning/"
+    },
+    {
+      "official_id": 2364,
+      "title": "浮点数",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.986,
+      "students_count": 8371,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2364/learning/"
+    },
+    {
+      "official_id": 2365,
+      "title": "求余",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.989,
+      "students_count": 15614,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2365/learning/"
+    },
+    {
+      "official_id": 2366,
+      "title": "双阶乘",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.969,
+      "students_count": 8577,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2366/learning/"
+    },
+    {
+      "official_id": 2367,
+      "title": "格点",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.986,
+      "students_count": 11712,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2367/learning/"
+    },
+    {
+      "official_id": 2371,
+      "title": "3 的倍数",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.971,
+      "students_count": 8024,
+      "tags": [
+        "枚举",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "枚举",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2371/learning/"
+    },
+    {
+      "official_id": 2374,
+      "title": "完全平方数",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.692,
+      "students_count": 1991,
+      "tags": [
+        "牛顿迭代法",
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "牛顿迭代法",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2374/learning/"
+    },
+    {
+      "official_id": 2377,
+      "title": "特殊年份",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 283,
+      "pass_rate": 0.978,
+      "students_count": 6665,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2377/learning/"
+    },
+    {
+      "official_id": 2378,
+      "title": "小平方",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 864,
+      "pass_rate": 0.937,
+      "students_count": 5740,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2378/learning/"
+    },
+    {
+      "official_id": 2384,
+      "title": "整数分解",
+      "year": 2021,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 344,
+      "pass_rate": 0.913,
+      "students_count": 3940,
+      "tags": [
+        "思维",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2021",
+        "思维",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2384/learning/"
+    },
+    {
+      "official_id": 359,
+      "title": "求和",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.424,
+      "students_count": 7204,
+      "tags": [
+        "前缀和"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "前缀和",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/359/learning/"
+    },
+    {
+      "official_id": 549,
+      "title": "扫雷",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 184,
+      "pass_rate": 0.947,
+      "students_count": 56621,
+      "tags": [
+        "思维",
+        "贪心",
+        "BFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "思维",
+        "贪心",
+        "省赛",
+        "BFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/549/learning/"
+    },
+    {
+      "official_id": 2060,
+      "title": "裁纸刀",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1282,
+      "pass_rate": 0.961,
+      "students_count": 75299,
+      "tags": [
+        "规律",
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "规律",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2060/learning/"
+    },
+    {
+      "official_id": 2061,
+      "title": "灭鼠先锋",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.825,
+      "students_count": 21911,
+      "tags": [
+        "思维",
+        "博弈"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "思维",
+        "省赛",
+        "博弈"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2061/learning/"
+    },
+    {
+      "official_id": 2080,
+      "title": "求和",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 344,
+      "pass_rate": 0.835,
+      "students_count": 41359,
+      "tags": [
+        "前缀和"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "前缀和",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2080/learning/"
+    },
+    {
+      "official_id": 2081,
+      "title": "选数异或",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.494,
+      "students_count": 19287,
+      "tags": [
+        "线段树",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "线段树",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2081/learning/"
+    },
+    {
+      "official_id": 2085,
+      "title": "爬树的甲壳虫",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.684,
+      "students_count": 11577,
+      "tags": [
+        "期望DP",
+        "动态规划",
+        "期望"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "期望DP",
+        "动态规划",
+        "期望"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2085/learning/"
+    },
+    {
+      "official_id": 2088,
+      "title": "最长不下降子序列",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.285,
+      "students_count": 18774,
+      "tags": [
+        "线段树",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "线段树",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2088/learning/"
+    },
+    {
+      "official_id": 2089,
+      "title": "扫描游戏",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.197,
+      "students_count": 8786,
+      "tags": [
+        "线段树",
+        "计算几何"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "线段树",
+        "省赛",
+        "计算几何"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2089/learning/"
+    },
+    {
+      "official_id": 2090,
+      "title": "数的拆分",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.413,
+      "students_count": 13184,
+      "tags": [
+        "思维",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "思维",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2090/learning/"
+    },
+    {
+      "official_id": 2094,
+      "title": "推导部分和",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.722,
+      "students_count": 11125,
+      "tags": [
+        "并查集",
+        "搜索"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "并查集",
+        "省赛",
+        "搜索"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2094/learning/"
+    },
+    {
+      "official_id": 2095,
+      "title": "九进制转十进制",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 184,
+      "pass_rate": 0.961,
+      "students_count": 77659,
+      "tags": [
+        "进制转换"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "进制转换"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2095/learning/"
+    },
+    {
+      "official_id": 2096,
+      "title": "顺子日期",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 409,
+      "pass_rate": 0.88,
+      "students_count": 59412,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2096/learning/"
+    },
+    {
+      "official_id": 2097,
+      "title": "青蛙过河",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.748,
+      "students_count": 29631,
+      "tags": [
+        "贪心",
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "贪心",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2097/learning/"
+    },
+    {
+      "official_id": 2098,
+      "title": "刷题统计",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 462,
+      "pass_rate": 0.687,
+      "students_count": 56721,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2098/learning/"
+    },
+    {
+      "official_id": 2107,
+      "title": "修剪灌木",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 622,
+      "pass_rate": 0.913,
+      "students_count": 49303,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2107/learning/"
+    },
+    {
+      "official_id": 2108,
+      "title": "X 进制减法",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 943,
+      "pass_rate": 0.688,
+      "students_count": 35106,
+      "tags": [
+        "贪心",
+        "进制转换"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "贪心",
+        "省赛",
+        "进制转换"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2108/learning/"
+    },
+    {
+      "official_id": 2109,
+      "title": "统计子矩阵",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 943,
+      "pass_rate": 0.442,
+      "students_count": 37686,
+      "tags": [
+        "双指针",
+        "前缀和"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "双指针",
+        "前缀和",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2109/learning/"
+    },
+    {
+      "official_id": 2110,
+      "title": "积木画",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.673,
+      "students_count": 25067,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2110/learning/"
+    },
+    {
+      "official_id": 2113,
+      "title": "扫雷",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.502,
+      "students_count": 8334,
+      "tags": [
+        "搜索"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "搜索"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2113/learning/"
+    },
+    {
+      "official_id": 2114,
+      "title": "李白打酒加强版",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.631,
+      "students_count": 26281,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2114/learning/"
+    },
+    {
+      "official_id": 2117,
+      "title": "砍竹子",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2069,
+      "pass_rate": 0.529,
+      "students_count": 31608,
+      "tags": [
+        "思维",
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "思维",
+        "贪心",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2117/learning/"
+    },
+    {
+      "official_id": 2118,
+      "title": "排列字母",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.955,
+      "students_count": 47333,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2118/learning/"
+    },
+    {
+      "official_id": 2119,
+      "title": "特殊时间",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.87,
+      "students_count": 25594,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2119/learning/"
+    },
+    {
+      "official_id": 2120,
+      "title": "纸张尺寸",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 222,
+      "pass_rate": 0.932,
+      "students_count": 36130,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2120/learning/"
+    },
+    {
+      "official_id": 2122,
+      "title": "数位排序",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.846,
+      "students_count": 31358,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2122/learning/"
+    },
+    {
+      "official_id": 2127,
+      "title": "消除游戏",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.201,
+      "students_count": 16249,
+      "tags": [
+        "并查集",
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "并查集",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2127/learning/"
+    },
+    {
+      "official_id": 2128,
+      "title": "重新排序",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.762,
+      "students_count": 16696,
+      "tags": [
+        "差分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "差分",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2128/learning/"
+    },
+    {
+      "official_id": 2129,
+      "title": "技能升级",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.374,
+      "students_count": 15639,
+      "tags": [
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2129/learning/"
+    },
+    {
+      "official_id": 2130,
+      "title": "重复的数",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1944,
+      "pass_rate": 0.341,
+      "students_count": 5587,
+      "tags": [
+        "莫队算法"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "莫队算法"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2130/learning/"
+    },
+    {
+      "official_id": 2131,
+      "title": "寻找整数",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.707,
+      "students_count": 23290,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2131/learning/"
+    },
+    {
+      "official_id": 2133,
+      "title": "GCD",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.752,
+      "students_count": 10151,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2133/learning/"
+    },
+    {
+      "official_id": 2134,
+      "title": "蜂巢",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.67,
+      "students_count": 16083,
+      "tags": [
+        "计算几何"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "计算几何"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2134/learning/"
+    },
+    {
+      "official_id": 2137,
+      "title": "全排列的价值",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.65,
+      "students_count": 19856,
+      "tags": [
+        "递推",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "递推",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2137/learning/"
+    },
+    {
+      "official_id": 2138,
+      "title": "最优清零方案",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.52,
+      "students_count": 12267,
+      "tags": [
+        "线段树"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "线段树",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2138/learning/"
+    },
+    {
+      "official_id": 2139,
+      "title": "因数平方和",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 784,
+      "pass_rate": 0.38,
+      "students_count": 7573,
+      "tags": [
+        "逆元",
+        "数论分块"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "逆元",
+        "省赛",
+        "数论分块"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2139/learning/"
+    },
+    {
+      "official_id": 2140,
+      "title": "星期计算",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.928,
+      "students_count": 19740,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2140/learning/"
+    },
+    {
+      "official_id": 2141,
+      "title": "山",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.772,
+      "students_count": 15618,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2141/learning/"
+    },
+    {
+      "official_id": 2142,
+      "title": "字符统计",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.924,
+      "students_count": 18233,
+      "tags": [
+        "哈希表"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "哈希表",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2142/learning/"
+    },
+    {
+      "official_id": 2143,
+      "title": "最少刷题数",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.484,
+      "students_count": 17284,
+      "tags": [
+        "前缀和",
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "前缀和",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2143/learning/"
+    },
+    {
+      "official_id": 2145,
+      "title": "求阶乘",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.645,
+      "students_count": 18238,
+      "tags": [
+        "二分",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "二分",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2145/learning/"
+    },
+    {
+      "official_id": 2147,
+      "title": "最大子矩阵",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1736,
+      "pass_rate": 0.648,
+      "students_count": 7414,
+      "tags": [
+        "双指针",
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "双指针",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2147/learning/"
+    },
+    {
+      "official_id": 2148,
+      "title": "数组切分",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.737,
+      "students_count": 10544,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2148/learning/"
+    },
+    {
+      "official_id": 2150,
+      "title": "回忆迷宫",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.4,
+      "students_count": 8632,
+      "tags": [],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2150/learning/"
+    },
+    {
+      "official_id": 2152,
+      "title": "红绿灯",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1852,
+      "pass_rate": 0.461,
+      "students_count": 8262,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2152/learning/"
+    },
+    {
+      "official_id": 2153,
+      "title": "拉箱子",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2069,
+      "pass_rate": 0.198,
+      "students_count": 6427,
+      "tags": [
+        "搜索"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "搜索"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2153/learning/"
+    },
+    {
+      "official_id": 2154,
+      "title": "矩形拼接",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.615,
+      "students_count": 9859,
+      "tags": [
+        "分类讨论"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "分类讨论"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2154/learning/"
+    },
+    {
+      "official_id": 2155,
+      "title": "质因数个数",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.512,
+      "students_count": 11697,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2155/learning/"
+    },
+    {
+      "official_id": 2376,
+      "title": "练习",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.968,
+      "students_count": 24536,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2376/learning/"
+    },
+    {
+      "official_id": 2379,
+      "title": "英文字母",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.983,
+      "students_count": 12230,
+      "tags": [
+        "字符串"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "字符串",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2379/learning/"
+    },
+    {
+      "official_id": 2380,
+      "title": "考勤刷卡",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.937,
+      "students_count": 9967,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2380/learning/"
+    },
+    {
+      "official_id": 2381,
+      "title": "三角回文数",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.945,
+      "students_count": 12557,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2381/learning/"
+    },
+    {
+      "official_id": 2382,
+      "title": "超级质数",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.941,
+      "students_count": 17370,
+      "tags": [
+        "思维",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "思维",
+        "省赛",
+        "数学"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2382/learning/"
+    },
+    {
+      "official_id": 2383,
+      "title": "卡片",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.813,
+      "students_count": 38681,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2383/learning/"
+    },
+    {
+      "official_id": 2385,
+      "title": "最大和",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.695,
+      "students_count": 8950,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2385/learning/"
+    },
+    {
+      "official_id": 2386,
+      "title": "染色时间",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 480,
+      "pass_rate": 0.755,
+      "students_count": 7185,
+      "tags": [
+        "BFS",
+        "最短路问题"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "BFS",
+        "最短路问题"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2386/learning/"
+    },
+    {
+      "official_id": 2387,
+      "title": "k倍区间",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.257,
+      "students_count": 7200,
+      "tags": [
+        "哈希表"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "哈希表",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2387/learning/"
+    },
+    {
+      "official_id": 2388,
+      "title": "第几小",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2048,
+      "pass_rate": 0.218,
+      "students_count": 4509,
+      "tags": [
+        "分块"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "分块",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2388/learning/"
+    },
+    {
+      "official_id": 2390,
+      "title": "单峰序列",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1839,
+      "pass_rate": 0.369,
+      "students_count": 3190,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2390/learning/"
+    },
+    {
+      "official_id": 2448,
+      "title": "水果拼盘",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 8389,
+      "tags": [
+        "Web 前端",
+        "HTML5",
+        "CSS3"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "HTML5",
+        "CSS3"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2448/learning/"
+    },
+    {
+      "official_id": 2449,
+      "title": "展开你的扇子",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.995,
+      "students_count": 6127,
+      "tags": [
+        "Web 前端",
+        "HTML5",
+        "CSS3"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "HTML5",
+        "CSS3"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2449/learning/"
+    },
+    {
+      "official_id": 2450,
+      "title": "和手机相处的时光",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 4184,
+      "tags": [
+        "Web 前端",
+        "ECharts"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "ECharts"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2450/learning/"
+    },
+    {
+      "official_id": 2451,
+      "title": "灯的颜色变化",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 4106,
+      "tags": [
+        "Web 前端",
+        "ES6"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "ES6"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2451/learning/"
+    },
+    {
+      "official_id": 2452,
+      "title": "冬奥大抽奖",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.979,
+      "students_count": 4001,
+      "tags": [
+        "Web 前端",
+        "JavaScript"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "JavaScript"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2452/learning/"
+    },
+    {
+      "official_id": 2453,
+      "title": "蓝桥知识网",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.964,
+      "students_count": 4663,
+      "tags": [
+        "Web 前端",
+        "HTML5",
+        "CSS3"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "HTML5",
+        "CSS3"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2453/learning/"
+    },
+    {
+      "official_id": 2454,
+      "title": "布局切换",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.961,
+      "students_count": 3133,
+      "tags": [
+        "Web 前端",
+        "Vue.js"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "Vue.js"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2454/learning/"
+    },
+    {
+      "official_id": 2455,
+      "title": "购物车",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 2399,
+      "tags": [
+        "Web 前端",
+        "Vue.js"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "Vue.js"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2455/learning/"
+    },
+    {
+      "official_id": 2456,
+      "title": "寻找小狼人",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.999,
+      "students_count": 3214,
+      "tags": [
+        "Web 前端",
+        "JavaScript"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "JavaScript"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2456/learning/"
+    },
+    {
+      "official_id": 2457,
+      "title": "课程列表",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.962,
+      "students_count": 4334,
+      "tags": [
+        "Web 前端",
+        "JavaScript"
+      ],
+      "source_tags": [
+        "2022",
+        "省赛",
+        "Web 前端",
+        "JavaScript"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/2457/learning/"
+    },
+    {
+      "official_id": 7325,
+      "title": "健身大调查",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.958,
+      "students_count": 1610,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "Web 前端"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/7325/learning/"
+    },
+    {
+      "official_id": 7326,
+      "title": "请到下一步",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.992,
+      "students_count": 2089,
+      "tags": [
+        "Web 前端",
+        "jQuery"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "Web 前端",
+        "jQuery"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/7326/learning/"
+    },
+    {
+      "official_id": 7328,
+      "title": "输入搜索联想",
+      "year": 2022,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.578,
+      "students_count": 1460,
+      "tags": [
+        "Web 前端",
+        "Vue.js"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2022",
+        "省赛",
+        "Web 前端",
+        "Vue.js"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/7328/learning/"
+    },
+    {
+      "official_id": 3491,
+      "title": "幸运数",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1201,
+      "pass_rate": 0.807,
+      "students_count": 37295,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3491/learning/"
+    },
+    {
+      "official_id": 3492,
+      "title": "日期统计",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1282,
+      "pass_rate": 0.776,
+      "students_count": 64470,
+      "tags": [
+        "暴力",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "暴力",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3492/learning/"
+    },
+    {
+      "official_id": 3493,
+      "title": "求和",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.913,
+      "students_count": 40156,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3493/learning/"
+    },
+    {
+      "official_id": 3494,
+      "title": "工作时长",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.727,
+      "students_count": 33611,
+      "tags": [
+        "字符串",
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "字符串",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3494/learning/"
+    },
+    {
+      "official_id": 3495,
+      "title": "特殊日期",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.9,
+      "students_count": 7935,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3495/learning/"
+    },
+    {
+      "official_id": 3496,
+      "title": "2023",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.675,
+      "students_count": 26703,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3496/learning/"
+    },
+    {
+      "official_id": 3497,
+      "title": "有奖问答",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1736,
+      "pass_rate": 0.795,
+      "students_count": 22315,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3497/learning/"
+    },
+    {
+      "official_id": 3498,
+      "title": "01串的熵",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1681,
+      "pass_rate": 0.859,
+      "students_count": 52475,
+      "tags": [
+        "暴力",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "暴力",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3498/learning/"
+    },
+    {
+      "official_id": 3499,
+      "title": "幸运数字",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.919,
+      "students_count": 33044,
+      "tags": [
+        "模拟",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "模拟",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3499/learning/"
+    },
+    {
+      "official_id": 3500,
+      "title": "阶乘求和",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 753,
+      "pass_rate": 0.895,
+      "students_count": 21212,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3500/learning/"
+    },
+    {
+      "official_id": 3501,
+      "title": "硬币兑换",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1624,
+      "pass_rate": 0.77,
+      "students_count": 23101,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3501/learning/"
+    },
+    {
+      "official_id": 3502,
+      "title": "平方差",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.619,
+      "students_count": 4855,
+      "tags": [
+        "思维",
+        "构造"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "思维",
+        "构造",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3502/learning/"
+    },
+    {
+      "official_id": 3503,
+      "title": "更小的数",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.775,
+      "students_count": 19704,
+      "tags": [
+        "区间DP",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "区间DP",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3503/learning/"
+    },
+    {
+      "official_id": 3504,
+      "title": "颜色平衡树",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1531,
+      "pass_rate": 0.323,
+      "students_count": 14543,
+      "tags": [
+        "DFS序",
+        "启发式合并",
+        "莫队算法"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "DFS序",
+        "启发式合并",
+        "省赛",
+        "莫队算法"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3504/learning/"
+    },
+    {
+      "official_id": 3505,
+      "title": "买瓜",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.485,
+      "students_count": 21178,
+      "tags": [
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3505/learning/"
+    },
+    {
+      "official_id": 3506,
+      "title": "网络稳定性",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.382,
+      "students_count": 12795,
+      "tags": [
+        "图论",
+        "LCA",
+        "Kruskal",
+        "生成树",
+        "倍增"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "图论",
+        "LCA",
+        "Kruskal",
+        "生成树",
+        "倍增",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3506/learning/"
+    },
+    {
+      "official_id": 3507,
+      "title": "异或和之和",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 707,
+      "pass_rate": 0.489,
+      "students_count": 19579,
+      "tags": [
+        "位运算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "位运算",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3507/learning/"
+    },
+    {
+      "official_id": 3508,
+      "title": "像素放置",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1564,
+      "pass_rate": 0.665,
+      "students_count": 13714,
+      "tags": [
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3508/learning/"
+    },
+    {
+      "official_id": 3509,
+      "title": "翻转硬币",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.093,
+      "students_count": 13224,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3509/learning/"
+    },
+    {
+      "official_id": 3510,
+      "title": "冶炼金属",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 480,
+      "pass_rate": 0.832,
+      "students_count": 58812,
+      "tags": [
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3510/learning/"
+    },
+    {
+      "official_id": 3511,
+      "title": "飞机降落",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 943,
+      "pass_rate": 0.761,
+      "students_count": 50146,
+      "tags": [
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3511/learning/"
+    },
+    {
+      "official_id": 3512,
+      "title": "接龙数列",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 707,
+      "pass_rate": 0.655,
+      "students_count": 41549,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3512/learning/"
+    },
+    {
+      "official_id": 3513,
+      "title": "岛屿个数",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.707,
+      "students_count": 39594,
+      "tags": [
+        "BFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "BFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3513/learning/"
+    },
+    {
+      "official_id": 3514,
+      "title": "子串简写",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1027,
+      "pass_rate": 0.637,
+      "students_count": 37825,
+      "tags": [
+        "前缀和"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "前缀和",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3514/learning/"
+    },
+    {
+      "official_id": 3515,
+      "title": "整数删除",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1842,
+      "pass_rate": 0.35,
+      "students_count": 34585,
+      "tags": [
+        "优先队列",
+        "链表",
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "优先队列",
+        "链表",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3515/learning/"
+    },
+    {
+      "official_id": 3516,
+      "title": "景区导游",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.447,
+      "students_count": 30559,
+      "tags": [
+        "倍增",
+        "BFS",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "倍增",
+        "省赛",
+        "BFS",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3516/learning/"
+    },
+    {
+      "official_id": 3517,
+      "title": "砍树",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1282,
+      "pass_rate": 0.373,
+      "students_count": 30730,
+      "tags": [
+        "LCA",
+        "树上差分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "LCA",
+        "树上差分",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3517/learning/"
+    },
+    {
+      "official_id": 3518,
+      "title": "三国游戏",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 860,
+      "pass_rate": 0.674,
+      "students_count": 30559,
+      "tags": [
+        "贪心",
+        "排序"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "贪心",
+        "排序",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3518/learning/"
+    },
+    {
+      "official_id": 3519,
+      "title": "填充",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1201,
+      "pass_rate": 0.828,
+      "students_count": 21616,
+      "tags": [
+        "贪心",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "贪心",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3519/learning/"
+    },
+    {
+      "official_id": 3520,
+      "title": "翻转",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.821,
+      "students_count": 23546,
+      "tags": [
+        "模拟",
+        "暴力"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "模拟",
+        "暴力",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3520/learning/"
+    },
+    {
+      "official_id": 3521,
+      "title": "子矩阵",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 864,
+      "pass_rate": 0.444,
+      "students_count": 19013,
+      "tags": [
+        "单调队列"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "单调队列",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3521/learning/"
+    },
+    {
+      "official_id": 3522,
+      "title": "互质数的个数",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 632,
+      "pass_rate": 0.437,
+      "students_count": 16505,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3522/learning/"
+    },
+    {
+      "official_id": 3524,
+      "title": "异或和之差",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1774,
+      "pass_rate": 0.406,
+      "students_count": 11532,
+      "tags": [
+        "字典树"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "字典树",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3524/learning/"
+    },
+    {
+      "official_id": 3525,
+      "title": "公因数匹配",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1116,
+      "pass_rate": 0.392,
+      "students_count": 15164,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "枚举",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3525/learning/"
+    },
+    {
+      "official_id": 3526,
+      "title": "子树的大小",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1282,
+      "pass_rate": 0.757,
+      "students_count": 17950,
+      "tags": [
+        "规律",
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "规律",
+        "思维",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3526/learning/"
+    },
+    {
+      "official_id": 3527,
+      "title": "阶乘的和",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1950,
+      "pass_rate": 0.548,
+      "students_count": 27844,
+      "tags": [
+        "分治"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "分治",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3527/learning/"
+    },
+    {
+      "official_id": 3528,
+      "title": "奇怪的数",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1851,
+      "pass_rate": 0.203,
+      "students_count": 15621,
+      "tags": [
+        "暴力",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "暴力",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3528/learning/"
+    },
+    {
+      "official_id": 3529,
+      "title": "太阳",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1905,
+      "pass_rate": 0.383,
+      "students_count": 10526,
+      "tags": [
+        "思维",
+        "计算几何"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "思维",
+        "省赛",
+        "计算几何"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3529/learning/"
+    },
+    {
+      "official_id": 3530,
+      "title": "高塔",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1893,
+      "pass_rate": 0.311,
+      "students_count": 16520,
+      "tags": [
+        "生成函数",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "生成函数",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3530/learning/"
+    },
+    {
+      "official_id": 3532,
+      "title": "平均",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 946,
+      "pass_rate": 0.879,
+      "students_count": 22270,
+      "tags": [
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "贪心",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3532/learning/"
+    },
+    {
+      "official_id": 3533,
+      "title": "棋盘",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 125,
+      "pass_rate": 0.887,
+      "students_count": 25962,
+      "tags": [
+        "差分",
+        "前缀和"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "差分",
+        "前缀和",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3533/learning/"
+    },
+    {
+      "official_id": 3534,
+      "title": "小蓝的旅行计划",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.269,
+      "students_count": 10895,
+      "tags": [
+        "优先队列",
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "优先队列",
+        "贪心",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3534/learning/"
+    },
+    {
+      "official_id": 3535,
+      "title": "数组分割",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 946,
+      "pass_rate": 0.752,
+      "students_count": 21589,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3535/learning/"
+    },
+    {
+      "official_id": 3536,
+      "title": "矩形总面积",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.66,
+      "students_count": 16800,
+      "tags": [
+        "模拟",
+        "计算几何"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "模拟",
+        "省赛",
+        "计算几何"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3536/learning/"
+    },
+    {
+      "official_id": 3538,
+      "title": "合并区域",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.237,
+      "students_count": 15166,
+      "tags": [
+        "并查集",
+        "模拟",
+        "BFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "并查集",
+        "模拟",
+        "省赛",
+        "BFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3538/learning/"
+    },
+    {
+      "official_id": 3539,
+      "title": "买二赠一",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1988,
+      "pass_rate": 0.616,
+      "students_count": 15483,
+      "tags": [
+        "队列",
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "队列",
+        "贪心",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3539/learning/"
+    },
+    {
+      "official_id": 3540,
+      "title": "合并石子",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.395,
+      "students_count": 12662,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3540/learning/"
+    },
+    {
+      "official_id": 3541,
+      "title": "最大开支",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1435,
+      "pass_rate": 0.714,
+      "students_count": 12884,
+      "tags": [
+        "优先队列",
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "优先队列",
+        "贪心",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3541/learning/"
+    },
+    {
+      "official_id": 3542,
+      "title": "魔法阵",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1687,
+      "pass_rate": 0.511,
+      "students_count": 13146,
+      "tags": [
+        "Dijkstra",
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "Dijkstra",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3542/learning/"
+    },
+    {
+      "official_id": 3543,
+      "title": "松散子序列",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 556,
+      "pass_rate": 0.758,
+      "students_count": 19506,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3543/learning/"
+    },
+    {
+      "official_id": 3544,
+      "title": "管道",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1500,
+      "pass_rate": 0.684,
+      "students_count": 22012,
+      "tags": [
+        "贪心",
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "贪心",
+        "省赛",
+        "二分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3544/learning/"
+    },
+    {
+      "official_id": 3545,
+      "title": "保险箱",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2103,
+      "pass_rate": 0.585,
+      "students_count": 16672,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3545/learning/"
+    },
+    {
+      "official_id": 3546,
+      "title": "树上选点",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1893,
+      "pass_rate": 0.391,
+      "students_count": 13378,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3546/learning/"
+    },
+    {
+      "official_id": 3547,
+      "title": "T字消除",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.182,
+      "students_count": 12332,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "模拟",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3547/learning/"
+    },
+    {
+      "official_id": 3549,
+      "title": "异或和",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.767,
+      "students_count": 14511,
+      "tags": [
+        "DFS序",
+        "图论",
+        "树状数组"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "DFS序",
+        "图论",
+        "树状数组",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3549/learning/"
+    },
+    {
+      "official_id": 3550,
+      "title": "混乱的数组",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.292,
+      "students_count": 12738,
+      "tags": [
+        "思维",
+        "构造"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "思维",
+        "构造",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3550/learning/"
+    },
+    {
+      "official_id": 3552,
+      "title": "与或异或",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.897,
+      "students_count": 15396,
+      "tags": [
+        "位运算",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "位运算",
+        "省赛",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/3552/learning/"
+    },
+    {
+      "official_id": 4124,
+      "title": "分糖果2023",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.876,
+      "students_count": 12342,
+      "tags": [
+        "枚举",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "枚举",
+        "省赛",
+        "DFS"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/4124/learning/"
+    },
+    {
+      "official_id": 4985,
+      "title": "蜗牛",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1681,
+      "pass_rate": 0.758,
+      "students_count": 17610,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "动态规划"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/4985/learning/"
+    },
+    {
+      "official_id": 5003,
+      "title": "反异或01串",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1724,
+      "pass_rate": 0.392,
+      "students_count": 21253,
+      "tags": [
+        "Manacher"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "Manacher",
+        "省赛"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5003/learning/"
+    },
+    {
+      "official_id": 5133,
+      "title": "电影院排座位",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.928,
+      "students_count": 13263,
+      "tags": [
+        "Web 前端",
+        "CSS3"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "CSS3"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5133/learning/"
+    },
+    {
+      "official_id": 5134,
+      "title": "图片水印生成",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.98,
+      "students_count": 6842,
+      "tags": [
+        "Web 前端",
+        "JS 函数封装"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "JS 函数封装"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5134/learning/"
+    },
+    {
+      "official_id": 5135,
+      "title": "收集帛书碎片",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 5828,
+      "tags": [
+        "Web 前端",
+        "JS 函数封装"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "JS 函数封装"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5135/learning/"
+    },
+    {
+      "official_id": 5136,
+      "title": "自适应页面",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.882,
+      "students_count": 5746,
+      "tags": [
+        "Web 前端",
+        "HTML5",
+        "CSS3",
+        "jQuery"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "HTML5",
+        "CSS3",
+        "jQuery"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5136/learning/"
+    },
+    {
+      "official_id": 5137,
+      "title": "全球新冠疫情数据统计",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.314,
+      "students_count": 3817,
+      "tags": [
+        "Web 前端",
+        "Vue.js",
+        "ECharts",
+        "异步"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "Vue.js",
+        "ECharts",
+        "异步"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5137/learning/"
+    },
+    {
+      "official_id": 5138,
+      "title": "年度明星项目",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.665,
+      "students_count": 2816,
+      "tags": [
+        "Web 前端",
+        "JavaScript",
+        "JS 函数封装",
+        "异步"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "JavaScript",
+        "JS 函数封装",
+        "异步"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5138/learning/"
+    },
+    {
+      "official_id": 5139,
+      "title": "视频弹幕",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.913,
+      "students_count": 4141,
+      "tags": [
+        "Web 前端",
+        "JavaScript",
+        "HTML5"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "JavaScript",
+        "HTML5"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5139/learning/"
+    },
+    {
+      "official_id": 5140,
+      "title": "外卖给好评",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 3421,
+      "tags": [
+        "Web 前端",
+        "Vue.js",
+        "ElementUI"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "Vue.js",
+        "ElementUI"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5140/learning/"
+    },
+    {
+      "official_id": 5141,
+      "title": "ISBN 转换与生成",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.875,
+      "students_count": 1817,
+      "tags": [
+        "Web 前端",
+        "Vue.js",
+        "JS 函数封装"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "Vue.js",
+        "JS 函数封装"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5141/learning/"
+    },
+    {
+      "official_id": 5142,
+      "title": "Markdown 文档解析",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.495,
+      "students_count": 1904,
+      "tags": [
+        "Web 前端",
+        "Node.js"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "Node.js"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5142/learning/"
+    },
+    {
+      "official_id": 5143,
+      "title": "组课神器",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.342,
+      "students_count": 2786,
+      "tags": [
+        "Web 前端",
+        "JavaScript",
+        "异步"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "JavaScript",
+        "异步"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5143/learning/"
+    },
+    {
+      "official_id": 5144,
+      "title": "骨架屏",
+      "year": 2023,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.908,
+      "students_count": 1610,
+      "tags": [
+        "Web 前端",
+        "Vue.js"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "2023",
+        "省赛",
+        "Web 前端",
+        "Vue.js"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/5144/learning/"
+    },
+    {
+      "official_id": 18554,
+      "title": "智能停车系统",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.982,
+      "students_count": 3754,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18554/learning/"
+    },
+    {
+      "official_id": 18555,
+      "title": "分享点滴",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.956,
+      "students_count": 2705,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18555/learning/"
+    },
+    {
+      "official_id": 18556,
+      "title": "布局切换",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.98,
+      "students_count": 3496,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18556/learning/"
+    },
+    {
+      "official_id": 18557,
+      "title": "产品360度展示",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.954,
+      "students_count": 3334,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18557/learning/"
+    },
+    {
+      "official_id": 18558,
+      "title": "多表单校验",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.937,
+      "students_count": 2503,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18558/learning/"
+    },
+    {
+      "official_id": 18559,
+      "title": "找回连接的奇幻之旅",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.934,
+      "students_count": 2455,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18559/learning/"
+    },
+    {
+      "official_id": 18560,
+      "title": "悠然画境",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.951,
+      "students_count": 1682,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18560/learning/"
+    },
+    {
+      "official_id": 18561,
+      "title": "简易 JSX 解析器",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.918,
+      "students_count": 1236,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18561/learning/"
+    },
+    {
+      "official_id": 18562,
+      "title": "tree 命令助手",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.945,
+      "students_count": 1763,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18562/learning/"
+    },
+    {
+      "official_id": 18563,
+      "title": "Github 明星项目统计",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.849,
+      "students_count": 1803,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18563/learning/"
+    },
+    {
+      "official_id": 18564,
+      "title": "小蓝驿站",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.888,
+      "students_count": 1985,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18564/learning/"
+    },
+    {
+      "official_id": 18565,
+      "title": "商品浏览足迹",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.97,
+      "students_count": 2012,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18565/learning/"
+    },
+    {
+      "official_id": 18566,
+      "title": "扫雷游戏",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.817,
+      "students_count": 1163,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18566/learning/"
+    },
+    {
+      "official_id": 18567,
+      "title": "蓝桥云盘",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.892,
+      "students_count": 330,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18567/learning/"
+    },
+    {
+      "official_id": 18568,
+      "title": "爱拼才会赢",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 965,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18568/learning/"
+    },
+    {
+      "official_id": 18569,
+      "title": "头像合成器",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.982,
+      "students_count": 924,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18569/learning/"
+    },
+    {
+      "official_id": 18570,
+      "title": "窗外的细雨",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.994,
+      "students_count": 871,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18570/learning/"
+    },
+    {
+      "official_id": 18571,
+      "title": "挑战者计划",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.814,
+      "students_count": 729,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18571/learning/"
+    },
+    {
+      "official_id": 18572,
+      "title": "照片展览馆",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.872,
+      "students_count": 767,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18572/learning/"
+    },
+    {
+      "official_id": 18573,
+      "title": "年会不能停",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.919,
+      "students_count": 540,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18573/learning/"
+    },
+    {
+      "official_id": 18574,
+      "title": "蓝桥云课开发者大会",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.904,
+      "students_count": 477,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18574/learning/"
+    },
+    {
+      "official_id": 18575,
+      "title": "服务器代理",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.936,
+      "students_count": 459,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18575/learning/"
+    },
+    {
+      "official_id": 18576,
+      "title": "搜索指数",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.944,
+      "students_count": 337,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18576/learning/"
+    },
+    {
+      "official_id": 18577,
+      "title": "JavaScript 代码规范检查器",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.581,
+      "students_count": 295,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18577/learning/"
+    },
+    {
+      "official_id": 18578,
+      "title": "宠物管理",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.901,
+      "students_count": 502,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18578/learning/"
+    },
+    {
+      "official_id": 18579,
+      "title": "NPM Download Simulator",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.869,
+      "students_count": 1197,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18579/learning/"
+    },
+    {
+      "official_id": 18580,
+      "title": "成绩小助手",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.852,
+      "students_count": 366,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18580/learning/"
+    },
+    {
+      "official_id": 18581,
+      "title": "中国象棋-马的走法",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.886,
+      "students_count": 359,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/18581/learning/"
+    },
+    {
+      "official_id": 19694,
+      "title": "五子棋对弈",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1569,
+      "pass_rate": 0.691,
+      "students_count": 41347,
+      "tags": [
+        "模拟",
+        "暴力",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "暴力",
+        "省赛",
+        "DFS",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19694/learning/"
+    },
+    {
+      "official_id": 19695,
+      "title": "握手问题",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.894,
+      "students_count": 95004,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19695/learning/"
+    },
+    {
+      "official_id": 19696,
+      "title": "拼正方形",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1624,
+      "pass_rate": 0.714,
+      "students_count": 43477,
+      "tags": [
+        "枚举",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "枚举",
+        "省赛",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19696/learning/"
+    },
+    {
+      "official_id": 19697,
+      "title": "劲舞团",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 12,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2224,
+      "pass_rate": 0.712,
+      "students_count": 33160,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19697/learning/"
+    },
+    {
+      "official_id": 19698,
+      "title": "报数游戏",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 784,
+      "pass_rate": 0.849,
+      "students_count": 27718,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19698/learning/"
+    },
+    {
+      "official_id": 19699,
+      "title": "类斐波那契循环数",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 707,
+      "pass_rate": 0.806,
+      "students_count": 23466,
+      "tags": [
+        "暴力",
+        "构造",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "暴力",
+        "构造",
+        "枚举",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19699/learning/"
+    },
+    {
+      "official_id": 19700,
+      "title": "召唤数学精灵",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1500,
+      "pass_rate": 0.664,
+      "students_count": 26392,
+      "tags": [
+        "思维",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "思维",
+        "省赛",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19700/learning/"
+    },
+    {
+      "official_id": 19701,
+      "title": "穿越时空之门",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.888,
+      "students_count": 45441,
+      "tags": [
+        "枚举",
+        "进制转换"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "枚举",
+        "省赛",
+        "进制转换",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19701/learning/"
+    },
+    {
+      "official_id": 19702,
+      "title": "数字串个数",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 360,
+      "pass_rate": 0.814,
+      "students_count": 27845,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19702/learning/"
+    },
+    {
+      "official_id": 19703,
+      "title": "训练士兵",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1360,
+      "pass_rate": 0.672,
+      "students_count": 33652,
+      "tags": [
+        "贪心",
+        "排序",
+        "前缀和"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "贪心",
+        "排序",
+        "前缀和",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19703/learning/"
+    },
+    {
+      "official_id": 19704,
+      "title": "团建",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1116,
+      "pass_rate": 0.781,
+      "students_count": 27428,
+      "tags": [
+        "哈希表",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "哈希表",
+        "省赛",
+        "DFS",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19704/learning/"
+    },
+    {
+      "official_id": 19705,
+      "title": "成绩统计",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 13,
+      "difficulty_label": "挑战",
+      "difficulty_value": 0,
+      "pass_rate": 0.598,
+      "students_count": 24445,
+      "tags": [
+        "双指针",
+        "前缀和",
+        "二分",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "双指针",
+        "前缀和",
+        "省赛",
+        "二分",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19705/learning/"
+    },
+    {
+      "official_id": 19706,
+      "title": "因数计数",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1724,
+      "pass_rate": 0.217,
+      "students_count": 19769,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19706/learning/"
+    },
+    {
+      "official_id": 19707,
+      "title": "零食采购",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1116,
+      "pass_rate": 0.553,
+      "students_count": 20077,
+      "tags": [
+        "LCA",
+        "树上差分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "LCA",
+        "树上差分",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19707/learning/"
+    },
+    {
+      "official_id": 19708,
+      "title": "封印宝石",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2042,
+      "pass_rate": 0.301,
+      "students_count": 19273,
+      "tags": [
+        "线段树",
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "线段树",
+        "贪心",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19708/learning/"
+    },
+    {
+      "official_id": 19709,
+      "title": "好数",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 632,
+      "pass_rate": 0.881,
+      "students_count": 79165,
+      "tags": [
+        "暴力",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "暴力",
+        "枚举",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19709/learning/"
+    },
+    {
+      "official_id": 19710,
+      "title": "R 格式",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1288,
+      "pass_rate": 0.29,
+      "students_count": 56388,
+      "tags": [
+        "模拟",
+        "高精度"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "高精度",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19710/learning/"
+    },
+    {
+      "official_id": 19711,
+      "title": "宝石组合",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1201,
+      "pass_rate": 0.323,
+      "students_count": 53779,
+      "tags": [
+        "唯一分解定理",
+        "GCD",
+        "数学",
+        "LCM"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "唯一分解定理",
+        "GCD",
+        "省赛",
+        "数学",
+        "LCM",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19711/learning/"
+    },
+    {
+      "official_id": 19712,
+      "title": "数字接龙",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1663,
+      "pass_rate": 0.47,
+      "students_count": 54305,
+      "tags": [
+        "模拟",
+        "暴力",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "暴力",
+        "省赛",
+        "DFS",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19712/learning/"
+    },
+    {
+      "official_id": 19713,
+      "title": "拔河",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1790,
+      "pass_rate": 0.443,
+      "students_count": 53405,
+      "tags": [
+        "双指针",
+        "枚举",
+        "二分",
+        "STL"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "双指针",
+        "枚举",
+        "省赛",
+        "二分",
+        "STL",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19713/learning/"
+    },
+    {
+      "official_id": 19714,
+      "title": "数字诗意",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 784,
+      "pass_rate": 0.681,
+      "students_count": 35966,
+      "tags": [
+        "规律",
+        "思维",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "规律",
+        "思维",
+        "省赛",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19714/learning/"
+    },
+    {
+      "official_id": 19715,
+      "title": "回文数组",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2069,
+      "pass_rate": 0.663,
+      "students_count": 27026,
+      "tags": [
+        "思维",
+        "贪心",
+        "贡献计算",
+        "回文数"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "思维",
+        "贪心",
+        "省赛",
+        "贡献计算",
+        "回文数",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19715/learning/"
+    },
+    {
+      "official_id": 19716,
+      "title": "商品库存管理",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 864,
+      "pass_rate": 0.769,
+      "students_count": 23370,
+      "tags": [
+        "差分",
+        "思维",
+        "前缀和"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "差分",
+        "思维",
+        "前缀和",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19716/learning/"
+    },
+    {
+      "official_id": 19717,
+      "title": "挖矿",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1624,
+      "pass_rate": 0.751,
+      "students_count": 23729,
+      "tags": [
+        "前缀和",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "前缀和",
+        "枚举",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19717/learning/"
+    },
+    {
+      "official_id": 19718,
+      "title": "回文字符串",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1201,
+      "pass_rate": 0.738,
+      "students_count": 40112,
+      "tags": [
+        "字符串hash",
+        "前缀和"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "字符串hash",
+        "前缀和",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19718/learning/"
+    },
+    {
+      "official_id": 19719,
+      "title": "吊坠",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.496,
+      "students_count": 18931,
+      "tags": [
+        "字符串hash",
+        "Kruskal",
+        "最小生成树",
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "字符串hash",
+        "Kruskal",
+        "最小生成树",
+        "省赛",
+        "二分",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19719/learning/"
+    },
+    {
+      "official_id": 19720,
+      "title": "智力测试",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1995,
+      "pass_rate": 0.299,
+      "students_count": 17870,
+      "tags": [
+        "前缀和",
+        "二分",
+        "排列组合"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "前缀和",
+        "省赛",
+        "二分",
+        "排列组合",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19720/learning/"
+    },
+    {
+      "official_id": 19721,
+      "title": "最大异或结点",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1270,
+      "pass_rate": 0.366,
+      "students_count": 15572,
+      "tags": [
+        "字典树",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "字典树",
+        "枚举",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19721/learning/"
+    },
+    {
+      "official_id": 19722,
+      "title": "砍柴",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 707,
+      "pass_rate": 0.541,
+      "students_count": 20411,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "动态规划",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19722/learning/"
+    },
+    {
+      "official_id": 19723,
+      "title": "分布式队列",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 632,
+      "pass_rate": 0.823,
+      "students_count": 22770,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19723/learning/"
+    },
+    {
+      "official_id": 19724,
+      "title": "食堂",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2161,
+      "pass_rate": 0.647,
+      "students_count": 20221,
+      "tags": [
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "贪心",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19724/learning/"
+    },
+    {
+      "official_id": 19725,
+      "title": "最优分组",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 864,
+      "pass_rate": 0.615,
+      "students_count": 16077,
+      "tags": [
+        "数学",
+        "概率",
+        "期望"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "数学",
+        "概率",
+        "期望",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19725/learning/"
+    },
+    {
+      "official_id": 19726,
+      "title": "星际旅行",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 283,
+      "pass_rate": 0.73,
+      "students_count": 17580,
+      "tags": [
+        "Dijkstra",
+        "最短路问题",
+        "期望"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "Dijkstra",
+        "省赛",
+        "最短路问题",
+        "期望",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19726/learning/"
+    },
+    {
+      "official_id": 19727,
+      "title": "LITS 游戏",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2069,
+      "pass_rate": 0.395,
+      "students_count": 14905,
+      "tags": [
+        "模拟",
+        "暴力",
+        "枚举",
+        "搜索",
+        "DFS",
+        "剪枝"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "暴力",
+        "枚举",
+        "省赛",
+        "搜索",
+        "DFS",
+        "剪枝",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19727/learning/"
+    },
+    {
+      "official_id": 19728,
+      "title": "拼十字",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1200,
+      "pass_rate": 0.248,
+      "students_count": 14392,
+      "tags": [
+        "树状数组"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "树状数组",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19728/learning/"
+    },
+    {
+      "official_id": 19729,
+      "title": "连连看",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.408,
+      "students_count": 26725,
+      "tags": [
+        "哈希表",
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "哈希表",
+        "枚举",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19729/learning/"
+    },
+    {
+      "official_id": 19730,
+      "title": "神奇闹钟",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1282,
+      "pass_rate": 0.781,
+      "students_count": 25716,
+      "tags": [
+        "模拟",
+        "日期问题",
+        "单位换算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "日期问题",
+        "单位换算",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19730/learning/"
+    },
+    {
+      "official_id": 19731,
+      "title": "魔法巡游",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1944,
+      "pass_rate": 0.313,
+      "students_count": 19956,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "动态规划",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19731/learning/"
+    },
+    {
+      "official_id": 19732,
+      "title": "小球反弹",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1360,
+      "pass_rate": 0.657,
+      "students_count": 67176,
+      "tags": [
+        "思维",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "思维",
+        "省赛",
+        "数学",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19732/learning/"
+    },
+    {
+      "official_id": 19733,
+      "title": "封闭图形个数",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 222,
+      "pass_rate": 0.83,
+      "students_count": 32736,
+      "tags": [
+        "排序"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "排序",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19733/learning/"
+    },
+    {
+      "official_id": 19734,
+      "title": "植物生命力",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1599,
+      "pass_rate": 0.36,
+      "students_count": 9612,
+      "tags": [
+        "树状数组",
+        "线段树",
+        "DFS"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "树状数组",
+        "线段树",
+        "省赛",
+        "DFS",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19734/learning/"
+    },
+    {
+      "official_id": 19735,
+      "title": "蓝桥村的真相",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.712,
+      "students_count": 22820,
+      "tags": [
+        "规律",
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "规律",
+        "思维",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19735/learning/"
+    },
+    {
+      "official_id": 19736,
+      "title": "缴纳过路费",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 784,
+      "pass_rate": 0.516,
+      "students_count": 20463,
+      "tags": [
+        "图论",
+        "连通块",
+        "差分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "图论",
+        "连通块",
+        "差分",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19736/learning/"
+    },
+    {
+      "official_id": 19737,
+      "title": "纯职业小组",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1905,
+      "pass_rate": 0.435,
+      "students_count": 34324,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "思维",
+        "省赛",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19737/learning/"
+    },
+    {
+      "official_id": 19937,
+      "title": "艺术与篮球",
+      "year": 2024,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 784,
+      "pass_rate": 0.942,
+      "students_count": 15754,
+      "tags": [
+        "模拟",
+        "枚举",
+        "日期问题"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "枚举",
+        "省赛",
+        "日期问题",
+        "2024"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/19937/learning/"
+    },
+    {
+      "official_id": 20506,
+      "title": "登山",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 12,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2263,
+      "pass_rate": 0.29,
+      "students_count": 10465,
+      "tags": [
+        "单调栈",
+        "并查集"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "单调栈",
+        "并查集",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20506/learning/"
+    },
+    {
+      "official_id": 20507,
+      "title": "甘蔗",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1116,
+      "pass_rate": 0.468,
+      "students_count": 6393,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "动态规划",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20507/learning/"
+    },
+    {
+      "official_id": 20509,
+      "title": "扫地机器人",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.238,
+      "students_count": 8290,
+      "tags": [
+        "基环树"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "基环树",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20509/learning/"
+    },
+    {
+      "official_id": 20510,
+      "title": "装修报价",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1528,
+      "pass_rate": 0.396,
+      "students_count": 21906,
+      "tags": [
+        "递推"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "递推",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20510/learning/"
+    },
+    {
+      "official_id": 20511,
+      "title": "原料采购",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1567,
+      "pass_rate": 0.529,
+      "students_count": 8196,
+      "tags": [
+        "优先队列"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "优先队列",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20511/learning/"
+    },
+    {
+      "official_id": 20512,
+      "title": "研发资源分配",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.317,
+      "students_count": 6342,
+      "tags": [
+        "思维",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "思维",
+        "省赛",
+        "数学",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20512/learning/"
+    },
+    {
+      "official_id": 20513,
+      "title": "异或和",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2103,
+      "pass_rate": 0.265,
+      "students_count": 12187,
+      "tags": [
+        "前缀和",
+        "位运算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "前缀和",
+        "位运算",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20513/learning/"
+    },
+    {
+      "official_id": 20515,
+      "title": "地雷阵",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 4,
+      "difficulty_label": "基础",
+      "difficulty_value": 707,
+      "pass_rate": 0.738,
+      "students_count": 8558,
+      "tags": [
+        "计算几何"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "计算几何",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20515/learning/"
+    },
+    {
+      "official_id": 20516,
+      "title": "生产车间",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 10,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1883,
+      "pass_rate": 0.333,
+      "students_count": 20364,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "动态规划",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20516/learning/"
+    },
+    {
+      "official_id": 20517,
+      "title": "2 的幂",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1432,
+      "pass_rate": 0.363,
+      "students_count": 6755,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "动态规划",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20517/learning/"
+    },
+    {
+      "official_id": 20518,
+      "title": "书架还原",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 409,
+      "pass_rate": 0.641,
+      "students_count": 11354,
+      "tags": [
+        "强连通分量",
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "强连通分量",
+        "思维",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20518/learning/"
+    },
+    {
+      "official_id": 20519,
+      "title": "01 串",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1798,
+      "pass_rate": 0.155,
+      "students_count": 6236,
+      "tags": [
+        "规律",
+        "位运算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "规律",
+        "位运算",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20519/learning/"
+    },
+    {
+      "official_id": 20522,
+      "title": "拼好数",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.323,
+      "students_count": 10512,
+      "tags": [
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "贪心",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20522/learning/"
+    },
+    {
+      "official_id": 20524,
+      "title": "好串的数目",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1564,
+      "pass_rate": 0.662,
+      "students_count": 8480,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "思维",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20524/learning/"
+    },
+    {
+      "official_id": 20525,
+      "title": "水质检测",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2194,
+      "pass_rate": 0.486,
+      "students_count": 21799,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "动态规划",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20525/learning/"
+    },
+    {
+      "official_id": 20526,
+      "title": "数组翻转",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1782,
+      "pass_rate": 0.579,
+      "students_count": 5711,
+      "tags": [
+        "哈希表"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "哈希表",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20526/learning/"
+    },
+    {
+      "official_id": 20527,
+      "title": "园艺",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1360,
+      "pass_rate": 0.331,
+      "students_count": 11086,
+      "tags": [
+        "动态规划"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "动态规划",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20527/learning/"
+    },
+    {
+      "official_id": 20528,
+      "title": "小说",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 11,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2048,
+      "pass_rate": 0.511,
+      "students_count": 5508,
+      "tags": [
+        "思维"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "思维",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20528/learning/"
+    },
+    {
+      "official_id": 20529,
+      "title": "倒水",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1030,
+      "pass_rate": 0.68,
+      "students_count": 10959,
+      "tags": [
+        "二分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "二分",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20529/learning/"
+    },
+    {
+      "official_id": 20531,
+      "title": "黑客",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1566,
+      "pass_rate": 0.44,
+      "students_count": 8120,
+      "tags": [
+        "基环树",
+        "排列组合"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "基环树",
+        "省赛",
+        "排列组合",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20531/learning/"
+    },
+    {
+      "official_id": 20532,
+      "title": "画展布置",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1201,
+      "pass_rate": 0.604,
+      "students_count": 23049,
+      "tags": [
+        "排序",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "排序",
+        "省赛",
+        "数学",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20532/learning/"
+    },
+    {
+      "official_id": 20533,
+      "title": "冷热数据队列",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 864,
+      "pass_rate": 0.785,
+      "students_count": 8651,
+      "tags": [
+        "数据结构"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "数据结构",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20533/learning/"
+    },
+    {
+      "official_id": 20534,
+      "title": "爆破",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 9,
+      "difficulty_label": "挑战",
+      "difficulty_value": 1736,
+      "pass_rate": 0.484,
+      "students_count": 6709,
+      "tags": [
+        "最小生成树"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "最小生成树",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20534/learning/"
+    },
+    {
+      "official_id": 20535,
+      "title": "A · B Problem",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1360,
+      "pass_rate": 0.33,
+      "students_count": 12887,
+      "tags": [
+        "前缀和",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "前缀和",
+        "省赛",
+        "数学",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20535/learning/"
+    },
+    {
+      "official_id": 20537,
+      "title": "红黑树",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 480,
+      "pass_rate": 0.817,
+      "students_count": 10175,
+      "tags": [
+        "递归"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "递归",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20537/learning/"
+    },
+    {
+      "official_id": 20538,
+      "title": "产值调整",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 556,
+      "pass_rate": 0.721,
+      "students_count": 25541,
+      "tags": [
+        "模拟",
+        "规律"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "规律",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20538/learning/"
+    },
+    {
+      "official_id": 20539,
+      "title": "最短距离",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 184,
+      "pass_rate": 0.857,
+      "students_count": 13217,
+      "tags": [
+        "贪心"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "贪心",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20539/learning/"
+    },
+    {
+      "official_id": 20540,
+      "title": "最大数字",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 0,
+      "pass_rate": 0.434,
+      "students_count": 9315,
+      "tags": [
+        "贪心",
+        "高精度"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "贪心",
+        "高精度",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20540/learning/"
+    },
+    {
+      "official_id": 20541,
+      "title": "魔法科考试",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 946,
+      "pass_rate": 0.561,
+      "students_count": 8768,
+      "tags": [
+        "线性筛",
+        "埃氏筛",
+        "质数"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "线性筛",
+        "埃氏筛",
+        "省赛",
+        "质数",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20541/learning/"
+    },
+    {
+      "official_id": 20542,
+      "title": "最多次数",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 556,
+      "pass_rate": 0.806,
+      "students_count": 13154,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20542/learning/"
+    },
+    {
+      "official_id": 20544,
+      "title": "抽奖",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1201,
+      "pass_rate": 0.835,
+      "students_count": 10721,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20544/learning/"
+    },
+    {
+      "official_id": 20545,
+      "title": "可分解的正整数",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 8,
+      "difficulty_label": "提高",
+      "difficulty_value": 1564,
+      "pass_rate": 0.698,
+      "students_count": 26843,
+      "tags": [
+        "思维",
+        "构造"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "思维",
+        "构造",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20545/learning/"
+    },
+    {
+      "official_id": 20546,
+      "title": "变换数组",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.937,
+      "students_count": 12500,
+      "tags": [
+        "模拟",
+        "位运算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "位运算",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20546/learning/"
+    },
+    {
+      "official_id": 20547,
+      "title": "电池分组",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 344,
+      "pass_rate": 0.893,
+      "students_count": 8743,
+      "tags": [
+        "位运算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "位运算",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20547/learning/"
+    },
+    {
+      "official_id": 20549,
+      "title": "黑白棋",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.772,
+      "students_count": 10977,
+      "tags": [
+        "搜索",
+        "递归"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "搜索",
+        "递归",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20549/learning/"
+    },
+    {
+      "official_id": 20550,
+      "title": "客流量上限",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 12,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2295,
+      "pass_rate": 0.411,
+      "students_count": 27437,
+      "tags": [
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "数学",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20550/learning/"
+    },
+    {
+      "official_id": 20551,
+      "title": "2025",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 5,
+      "difficulty_label": "进阶",
+      "difficulty_value": 946,
+      "pass_rate": 0.834,
+      "students_count": 11950,
+      "tags": [
+        "暴力"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "暴力",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20551/learning/"
+    },
+    {
+      "official_id": 20552,
+      "title": "IPv6",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 12,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2352,
+      "pass_rate": 0.334,
+      "students_count": 9866,
+      "tags": [
+        "枚举",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "枚举",
+        "省赛",
+        "数学",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20552/learning/"
+    },
+    {
+      "official_id": 20553,
+      "title": "消失的蓝宝",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 6,
+      "difficulty_label": "进阶",
+      "difficulty_value": 1030,
+      "pass_rate": 0.817,
+      "students_count": 9779,
+      "tags": [
+        "枚举",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "枚举",
+        "省赛",
+        "数学",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20553/learning/"
+    },
+    {
+      "official_id": 20554,
+      "title": "最长字符串",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 15,
+      "difficulty_label": "挑战",
+      "difficulty_value": 2842,
+      "pass_rate": 0.453,
+      "students_count": 14374,
+      "tags": [
+        "模拟",
+        "排序"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "排序",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20554/learning/"
+    },
+    {
+      "official_id": 20555,
+      "title": "脉冲强度之和",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 3,
+      "difficulty_label": "基础",
+      "difficulty_value": 409,
+      "pass_rate": 0.959,
+      "students_count": 990,
+      "tags": [
+        "枚举",
+        "数学"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "枚举",
+        "省赛",
+        "数学",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20555/learning/"
+    },
+    {
+      "official_id": 20557,
+      "title": "寻找质数",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.912,
+      "students_count": 18518,
+      "tags": [
+        "质数"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "质数",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20557/learning/"
+    },
+    {
+      "official_id": 20558,
+      "title": "移动距离",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 7,
+      "difficulty_label": "提高",
+      "difficulty_value": 1282,
+      "pass_rate": 0.688,
+      "students_count": 32891,
+      "tags": [
+        "计算几何"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "计算几何",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20558/learning/"
+    },
+    {
+      "official_id": 20559,
+      "title": "数位倍数",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 222,
+      "pass_rate": 0.893,
+      "students_count": 15377,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20559/learning/"
+    },
+    {
+      "official_id": 20560,
+      "title": "逃离高塔",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 184,
+      "pass_rate": 0.93,
+      "students_count": 14857,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20560/learning/"
+    },
+    {
+      "official_id": 20561,
+      "title": "偏蓝",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.944,
+      "students_count": 19924,
+      "tags": [
+        "枚举"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "枚举",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20561/learning/"
+    },
+    {
+      "official_id": 20562,
+      "title": "2025图形",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 222,
+      "pass_rate": 0.868,
+      "students_count": 13301,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20562/learning/"
+    },
+    {
+      "official_id": 20563,
+      "title": "LQ图形",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 2,
+      "difficulty_label": "入门",
+      "difficulty_value": 222,
+      "pass_rate": 0.944,
+      "students_count": 14973,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20563/learning/"
+    },
+    {
+      "official_id": 20564,
+      "title": "攻击次数",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "算法",
+      "difficulty_level": 1,
+      "difficulty_label": "入门",
+      "difficulty_value": 103,
+      "pass_rate": 0.916,
+      "students_count": 24508,
+      "tags": [
+        "模拟"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "模拟",
+        "省赛",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20564/learning/"
+    },
+    {
+      "official_id": 20683,
+      "title": "精英云课堂",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.927,
+      "students_count": 674,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20683/learning/"
+    },
+    {
+      "official_id": 20684,
+      "title": "沉浸阅读",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.003,
+      "students_count": 635,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20684/learning/"
+    },
+    {
+      "official_id": 20685,
+      "title": "智能 word 文档助手",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.87,
+      "students_count": 565,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20685/learning/"
+    },
+    {
+      "official_id": 20686,
+      "title": "图形设计工具",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.868,
+      "students_count": 421,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20686/learning/"
+    },
+    {
+      "official_id": 20687,
+      "title": "内存优化之一键清理垃圾文件",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.946,
+      "students_count": 369,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20687/learning/"
+    },
+    {
+      "official_id": 20688,
+      "title": "二维码生成器",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.867,
+      "students_count": 617,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20688/learning/"
+    },
+    {
+      "official_id": 20689,
+      "title": "代码精灵",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.964,
+      "students_count": 352,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20689/learning/"
+    },
+    {
+      "official_id": 20690,
+      "title": "大事件活动日历",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.672,
+      "students_count": 279,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20690/learning/"
+    },
+    {
+      "official_id": 20691,
+      "title": "新闻中心",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.869,
+      "students_count": 316,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20691/learning/"
+    },
+    {
+      "official_id": 20692,
+      "title": "天气预报",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.866,
+      "students_count": 295,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20692/learning/"
+    },
+    {
+      "official_id": 20693,
+      "title": "批量导入",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.612,
+      "students_count": 263,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20693/learning/"
+    },
+    {
+      "official_id": 20694,
+      "title": "Github 身份验证",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.629,
+      "students_count": 264,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20694/learning/"
+    },
+    {
+      "official_id": 20695,
+      "title": "拼车路线规划工具",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.867,
+      "students_count": 191,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20695/learning/"
+    },
+    {
+      "official_id": 20696,
+      "title": "欧洲杯顶级球员数据分析",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "Web 应用开发",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.958,
+      "students_count": 364,
+      "tags": [
+        "Web 前端"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Web 前端",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20696/learning/"
+    },
+    {
+      "official_id": 20712,
+      "title": "按比例划分数据集",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.743,
+      "students_count": 99,
+      "tags": [
+        "数据集划分"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "数据集划分"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20712/learning/"
+    },
+    {
+      "official_id": 20713,
+      "title": "多分类平均交叉熵损失",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.969,
+      "students_count": 62,
+      "tags": [
+        "模型损失计算"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "模型损失计算"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20713/learning/"
+    },
+    {
+      "official_id": 20714,
+      "title": "SKlearn 决策树后剪枝",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.824,
+      "students_count": 93,
+      "tags": [
+        "SKlearn"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "SKlearn"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20714/learning/"
+    },
+    {
+      "official_id": 20715,
+      "title": "Faster RCNN 模型转换与推理",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.842,
+      "students_count": 62,
+      "tags": [
+        "NumPy",
+        "ONNX"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "NumPy",
+        "ONNX"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20715/learning/"
+    },
+    {
+      "official_id": 20717,
+      "title": "IP 特征向量化与降维",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.875,
+      "students_count": 53,
+      "tags": [
+        "SKlearn"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "SKlearn"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20717/learning/"
+    },
+    {
+      "official_id": 20718,
+      "title": "ONNXRuntime 量化后差异分析",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 39,
+      "tags": [
+        "ONNX"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "ONNX"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20718/learning/"
+    },
+    {
+      "official_id": 20719,
+      "title": "模型推理",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.0,
+      "students_count": 59,
+      "tags": [
+        "模型推理"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "模型推理",
+        "2025"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20719/learning/"
+    },
+    {
+      "official_id": 20720,
+      "title": "图像批量归一化",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 67,
+      "tags": [
+        "图像数据处理"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "图像数据处理"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20720/learning/"
+    },
+    {
+      "official_id": 20721,
+      "title": "ONNXRuntime 静态量化",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 45,
+      "tags": [
+        "ONNX"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "ONNX"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20721/learning/"
+    },
+    {
+      "official_id": 20722,
+      "title": "JSON数据封装",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.8,
+      "students_count": 66,
+      "tags": [
+        "数据转换",
+        "数据分析"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "数据转换",
+        "数据分析"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20722/learning/"
+    },
+    {
+      "official_id": 20723,
+      "title": "自定义 Adam 算法",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.933,
+      "students_count": 65,
+      "tags": [
+        "Pytorch",
+        "NumPy"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Pytorch",
+        "2025",
+        "NumPy"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20723/learning/"
+    },
+    {
+      "official_id": 20724,
+      "title": "决策树后剪枝",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.923,
+      "students_count": 182,
+      "tags": [
+        "NumPy"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "NumPy"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20724/learning/"
+    },
+    {
+      "official_id": 20725,
+      "title": "分层 K-折交叉验证",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 44,
+      "tags": [
+        "模型训练与验证",
+        "SKlearn"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "模型训练与验证",
+        "2025",
+        "SKlearn"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20725/learning/"
+    },
+    {
+      "official_id": 20726,
+      "title": "IP 特征化",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 1.0,
+      "students_count": 51,
+      "tags": [
+        "SKlearn",
+        "Pandas",
+        "Gensim"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "2025",
+        "SKlearn",
+        "Pandas",
+        "Gensim"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20726/learning/"
+    },
+    {
+      "official_id": 20727,
+      "title": "YOLO 模型推理",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.622,
+      "students_count": 339,
+      "tags": [
+        "Pytorch",
+        "OpenCV"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Pytorch",
+        "2025",
+        "OpenCV"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20727/learning/"
+    },
+    {
+      "official_id": 20728,
+      "title": "自注意力机制",
+      "year": 2025,
+      "stage": "省赛",
+      "track": "人工智能应用",
+      "difficulty_level": 0,
+      "difficulty_label": "未标注",
+      "difficulty_value": 0,
+      "pass_rate": 0.941,
+      "students_count": 83,
+      "tags": [
+        "Pytorch",
+        "Self-Attention"
+      ],
+      "source_tags": [
+        "蓝桥杯",
+        "省赛",
+        "Pytorch",
+        "2025",
+        "Self-Attention"
+      ],
+      "official_url": "https://www.lanqiao.cn/problems/20728/learning/"
+    }
+  ]
+}
